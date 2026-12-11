@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-or-later
 set -euo pipefail
 
 # Minimal ChromeOS Flex loop-image installer for Debian 13 (Trixie)
+# Derived from ChromeOS Flex support in https://github.com/sebanc/linuxloops
 # Usage: sudo bash install-chromeos-flex.sh /path/to/chromeos-flex.img [size_in_GB]
 
 if [ "${EUID}" -ne 0 ]; then
